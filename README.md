@@ -49,13 +49,6 @@
 - [gym-padel-mangement-system](https://github.com/beshoy1612/gym-padel-mangement-system): C++ gym membership and court booking system
 - [Library-Management-System-OOP](https://github.com/beshoy1612/Library-Management-System-OOP): object-oriented library catalog in Java
 
-## GitHub stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=beshoy1612&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=beshoy1612&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=beshoy1612&theme=tokyonight&hide_border=true" alt="streak" />
 
 
