@@ -10,7 +10,7 @@
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/beshoy1612.karam)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beshoy1612.karam@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=beshoy1612&style=flat-square&color=2c5364)
+
 
 </div>
 
